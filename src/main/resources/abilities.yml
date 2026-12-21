@@ -28,3 +28,61 @@ abilities:
     tiers:
       1: {damage: 5, range: 5, width: 1.2, hits: 2, cooldown-ticks: 130, energy-cost: 22, particle: CLOUD, activation-sound: BLOCK_NOTE_BLOCK_HAT, attack-sound: ENTITY_PHANTOM_FLAP, impact-sound: ENTITY_PLAYER_HURT, particle-count: 14, particle-spread: 0.3, attack-type: MULTI_SLASH}
       2: {damage: 7.5, range: 6.5, width: 1.5, hits: 3, cooldown-ticks: 170, energy-cost: 30, particle: GUST, activation-sound: BLOCK_BEACON_ACTIVATE, attack-sound: ENTITY_BREEZE_SHOOT, impact-sound: ENTITY_PLAYER_HURT, particle-count: 28, particle-spread: 0.45, attack-type: MULTI_SLASH}
+
+  stone_rockbreaker:
+    style: STONE
+    name: Rockbreaker
+    max-tier: 2
+    tiers:
+      1: {damage: 8, range: 4.5, width: 1.4, hits: 1, cooldown-ticks: 150, energy-cost: 25, particle: BLOCK, activation-sound: BLOCK_STONE_BREAK, attack-sound: ENTITY_IRON_GOLEM_ATTACK, impact-sound: BLOCK_ANVIL_LAND, particle-count: 14, particle-spread: 0.3, attack-type: HEAVY_SLASH}
+      2: {damage: 12, range: 5.5, width: 1.7, hits: 1, cooldown-ticks: 190, energy-cost: 32, particle: BLOCK, activation-sound: BLOCK_ANVIL_USE, attack-sound: ENTITY_IRON_GOLEM_ATTACK, impact-sound: BLOCK_ANVIL_LAND, particle-count: 28, particle-spread: 0.45, attack-type: HEAVY_SLASH}
+  mist_hidden_clouds:
+    style: MIST
+    name: Hidden Clouds
+    max-tier: 2
+    tiers:
+      1: {damage: 5.5, range: 6, width: 1, hits: 1, cooldown-ticks: 110, energy-cost: 20, particle: WHITE_ASH, activation-sound: BLOCK_AMETHYST_BLOCK_CHIME, attack-sound: ENTITY_PHANTOM_FLAP, impact-sound: ENTITY_PLAYER_HURT, particle-count: 18, particle-spread: 0.35, attack-type: QUICK_SLASH}
+      2: {damage: 8.5, range: 7, width: 1.2, hits: 2, cooldown-ticks: 145, energy-cost: 27, particle: CLOUD, activation-sound: BLOCK_AMETHYST_CLUSTER_BREAK, attack-sound: ENTITY_PHANTOM_FLAP, impact-sound: ENTITY_PLAYER_HURT, particle-count: 30, particle-spread: 0.5, attack-type: QUICK_SLASH}
+  beast_fang_rush:
+    style: BEAST
+    name: Fang Rush
+    max-tier: 2
+    tiers:
+      1: {damage: 6, range: 5, width: 1, hits: 2, cooldown-ticks: 120, energy-cost: 22, particle: CRIT, activation-sound: ENTITY_WOLF_GROWL, attack-sound: ENTITY_PLAYER_ATTACK_CRIT, impact-sound: ENTITY_WOLF_HURT, particle-count: 15, particle-spread: 0.3, attack-type: MULTI_SLASH}
+      2: {damage: 8, range: 6, width: 1.3, hits: 3, cooldown-ticks: 160, energy-cost: 29, particle: SWEEP_ATTACK, activation-sound: ENTITY_WOLF_HOWL, attack-sound: ENTITY_PLAYER_ATTACK_KNOCKBACK, impact-sound: ENTITY_WOLF_HURT, particle-count: 26, particle-spread: 0.45, attack-type: MULTI_SLASH}
+  love_shivers_of_first_love:
+    style: LOVE
+    name: Shivers of First Love
+    max-tier: 2
+    tiers:
+      1: {damage: 6, range: 6, width: 0.9, hits: 1, cooldown-ticks: 120, energy-cost: 22, particle: HEART, activation-sound: BLOCK_AMETHYST_BLOCK_CHIME, attack-sound: ENTITY_PLAYER_ATTACK_SWEEP, impact-sound: ENTITY_PLAYER_HURT, particle-count: 14, particle-spread: 0.3, attack-type: WHIP_SLASH}
+      2: {damage: 9, range: 7, width: 1.2, hits: 2, cooldown-ticks: 160, energy-cost: 28, particle: HEART, activation-sound: BLOCK_AMETHYST_CLUSTER_BREAK, attack-sound: ENTITY_PLAYER_ATTACK_CRIT, impact-sound: ENTITY_PLAYER_HURT, particle-count: 25, particle-spread: 0.45, attack-type: WHIP_SLASH}
+  serpent_coiling_serpent:
+    style: SERPENT
+    name: Coiling Serpent
+    max-tier: 2
+    tiers:
+      1: {damage: 6, range: 6.5, width: 0.8, hits: 1, cooldown-ticks: 125, energy-cost: 23, particle: SNEEZE, activation-sound: ENTITY_SNAKE_HISS, attack-sound: ENTITY_PLAYER_ATTACK_SWEEP, impact-sound: ENTITY_PLAYER_HURT, particle-count: 16, particle-spread: 0.25, attack-type: CURVE_SLASH}
+      2: {damage: 9, range: 7.5, width: 1, hits: 2, cooldown-ticks: 165, energy-cost: 30, particle: SPELL_WITCH, activation-sound: ENTITY_SNAKE_HISS, attack-sound: ENTITY_PLAYER_ATTACK_CRIT, impact-sound: ENTITY_PLAYER_HURT, particle-count: 28, particle-spread: 0.4, attack-type: CURVE_SLASH}
+  sound_roar:
+    style: SOUND
+    name: Roar
+    max-tier: 2
+    tiers:
+      1: {damage: 7, range: 5.5, width: 1.3, hits: 1, cooldown-ticks: 140, energy-cost: 25, particle: NOTE, activation-sound: BLOCK_NOTE_BLOCK_BASS, attack-sound: ENTITY_WARDEN_SONIC_CHARGE, impact-sound: ENTITY_WARDEN_SONIC_BOOM, particle-count: 18, particle-spread: 0.35, attack-type: SONIC_BURST}
+      2: {damage: 10, range: 7, width: 1.6, hits: 2, cooldown-ticks: 180, energy-cost: 32, particle: SONIC_BOOM, activation-sound: BLOCK_NOTE_BLOCK_CHIME, attack-sound: ENTITY_WARDEN_SONIC_BOOM, impact-sound: ENTITY_WARDEN_SONIC_BOOM, particle-count: 32, particle-spread: 0.5, attack-type: SONIC_BURST}
+  insect_butterfly_dance:
+    style: INSECT
+    name: Butterfly Dance
+    max-tier: 2
+    tiers:
+      1: {damage: 5, range: 5.5, width: 0.75, hits: 2, cooldown-ticks: 100, energy-cost: 20, particle: WITCH, activation-sound: ENTITY_BEE_LOOP, attack-sound: ENTITY_BEE_STING, impact-sound: ENTITY_BEE_HURT, particle-count: 16, particle-spread: 0.25, attack-type: RAPID_THRUST}
+      2: {damage: 7.5, range: 6.5, width: 0.9, hits: 3, cooldown-ticks: 135, energy-cost: 27, particle: ENCHANT, activation-sound: ENTITY_BEE_LOOP_AGGRESSIVE, attack-sound: ENTITY_BEE_STING, impact-sound: ENTITY_BEE_HURT, particle-count: 28, particle-spread: 0.4, attack-type: RAPID_THRUST}
+  sun_dance:
+    style: SUN
+    name: Sun Dance
+    max-tier: 3
+    tiers:
+      1: {damage: 8, range: 6, width: 1, hits: 1, cooldown-ticks: 150, energy-cost: 28, particle: END_ROD, activation-sound: BLOCK_BEACON_POWER_SELECT, attack-sound: ENTITY_BLAZE_SHOOT, impact-sound: ENTITY_GENERIC_EXPLODE, particle-count: 18, particle-spread: 0.3, attack-type: SOLAR_SLASH}
+      2: {damage: 12, range: 7, width: 1.2, hits: 1, cooldown-ticks: 185, energy-cost: 34, particle: FLAME, activation-sound: BLOCK_BEACON_ACTIVATE, attack-sound: ENTITY_BLAZE_SHOOT, impact-sound: ENTITY_GENERIC_EXPLODE, particle-count: 30, particle-spread: 0.45, attack-type: SOLAR_SLASH}
+      3: {damage: 17, range: 8, width: 1.5, hits: 2, cooldown-ticks: 240, energy-cost: 42, particle: SOUL_FIRE_FLAME, activation-sound: ENTITY_WITHER_SPAWN, attack-sound: ENTITY_GENERIC_EXPLODE, impact-sound: ENTITY_GENERIC_EXPLODE, particle-count: 44, particle-spread: 0.6, attack-type: SOLAR_SLASH}
