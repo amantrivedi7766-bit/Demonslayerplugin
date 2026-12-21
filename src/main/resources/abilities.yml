@@ -1,0 +1,30 @@
+abilities:
+  water_surface_slash:
+    style: WATER
+    name: Water Surface Slash
+    max-tier: 2
+    tiers:
+      1: {damage: 6, range: 6, width: 0.8, hits: 1, cooldown-ticks: 100, energy-cost: 20, particle: SPLASH, activation-sound: BLOCK_WATER_AMBIENT, attack-sound: ENTITY_PLAYER_ATTACK_SWEEP, impact-sound: ENTITY_PLAYER_HURT, particle-count: 10, particle-spread: 0.2, attack-type: SLASH}
+      2: {damage: 9, range: 7, width: 1, hits: 1, cooldown-ticks: 110, energy-cost: 25, particle: FALLING_WATER, activation-sound: BLOCK_CONDUIT_ACTIVATE, attack-sound: ENTITY_PLAYER_ATTACK_CRIT, impact-sound: ENTITY_PLAYER_HURT, particle-count: 22, particle-spread: 0.35, attack-type: SLASH}
+  flame_unknowing_fire:
+    style: FLAME
+    name: Unknowing Fire
+    max-tier: 2
+    tiers:
+      1: {damage: 7, range: 5.5, width: 0.9, hits: 1, cooldown-ticks: 120, energy-cost: 22, particle: FLAME, activation-sound: BLOCK_FIRE_AMBIENT, attack-sound: ENTITY_BLAZE_SHOOT, impact-sound: ENTITY_BLAZE_HURT, particle-count: 12, particle-spread: 0.25, attack-type: DASH_SLASH}
+      2: {damage: 11, range: 6.5, width: 1.15, hits: 1, cooldown-ticks: 150, energy-cost: 28, particle: SOUL_FIRE_FLAME, activation-sound: BLOCK_FIRE_EXTINGUISH, attack-sound: ENTITY_GENERIC_EXPLODE, impact-sound: ENTITY_BLAZE_HURT, particle-count: 26, particle-spread: 0.4, attack-type: DASH_SLASH}
+  thunderclap_flash:
+    style: THUNDER
+    name: Thunderclap Flash
+    max-tier: 3
+    tiers:
+      1: {damage: 8, range: 7, width: 0.8, hits: 1, cooldown-ticks: 140, energy-cost: 25, particle: ELECTRIC_SPARK, activation-sound: BLOCK_BEACON_POWER_SELECT, attack-sound: ENTITY_LIGHTNING_BOLT_THUNDER, impact-sound: ENTITY_LIGHTNING_BOLT_IMPACT, particle-count: 12, particle-spread: 0.2, attack-type: DASH_SLASH}
+      2: {damage: 12, range: 8, width: 1, hits: 1, cooldown-ticks: 170, energy-cost: 30, particle: ELECTRIC_SPARK, activation-sound: BLOCK_BEACON_ACTIVATE, attack-sound: ENTITY_LIGHTNING_BOLT_THUNDER, impact-sound: ENTITY_LIGHTNING_BOLT_IMPACT, particle-count: 24, particle-spread: 0.35, attack-type: DASH_SLASH}
+      3: {damage: 16, range: 9, width: 1.2, hits: 1, cooldown-ticks: 220, energy-cost: 38, particle: END_ROD, activation-sound: ENTITY_WITHER_SPAWN, attack-sound: ENTITY_LIGHTNING_BOLT_THUNDER, impact-sound: ENTITY_LIGHTNING_BOLT_IMPACT, particle-count: 40, particle-spread: 0.5, attack-type: DASH_SLASH}
+  wind_whirlwind:
+    style: WIND
+    name: Whirlwind Cutter
+    max-tier: 2
+    tiers:
+      1: {damage: 5, range: 5, width: 1.2, hits: 2, cooldown-ticks: 130, energy-cost: 22, particle: CLOUD, activation-sound: BLOCK_NOTE_BLOCK_HAT, attack-sound: ENTITY_PHANTOM_FLAP, impact-sound: ENTITY_PLAYER_HURT, particle-count: 14, particle-spread: 0.3, attack-type: MULTI_SLASH}
+      2: {damage: 7.5, range: 6.5, width: 1.5, hits: 3, cooldown-ticks: 170, energy-cost: 30, particle: GUST, activation-sound: BLOCK_BEACON_ACTIVATE, attack-sound: ENTITY_BREEZE_SHOOT, impact-sound: ENTITY_PLAYER_HURT, particle-count: 28, particle-spread: 0.45, attack-type: MULTI_SLASH}
