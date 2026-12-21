@@ -1,0 +1,3 @@
+package com.twicefear.demonbreathing.ability;
+import com.twicefear.demonbreathing.DemonBreathing;import com.twicefear.demonbreathing.breathing.BreathingProfile;import org.bukkit.entity.Player;
+public final class AbilityUpgradeService {private final DemonBreathing plugin;public AbilityUpgradeService(DemonBreathing p){plugin=p;}public boolean completeTraining(Player player,String abilityId){AbilityDefinition a=plugin.abilityRegistry().get(abilityId);if(a==null)return false;BreathingProfile p=plugin.players().get(player);int current=p.abilityTier(a.id());if(current>=a.maxTier())return false;p.abilityTier(a.id(),current+1);plugin.players().save(player);plugin.cinematics().playUpgrade(player,a,current+1);return true;}}
