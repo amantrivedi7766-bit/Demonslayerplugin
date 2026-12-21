@@ -34,8 +34,8 @@ abilities:
     name: Rockbreaker
     max-tier: 2
     tiers:
-      1: {damage: 8, range: 4.5, width: 1.4, hits: 1, cooldown-ticks: 150, energy-cost: 25, particle: BLOCK, activation-sound: BLOCK_STONE_BREAK, attack-sound: ENTITY_IRON_GOLEM_ATTACK, impact-sound: BLOCK_ANVIL_LAND, particle-count: 14, particle-spread: 0.3, attack-type: HEAVY_SLASH}
-      2: {damage: 12, range: 5.5, width: 1.7, hits: 1, cooldown-ticks: 190, energy-cost: 32, particle: BLOCK, activation-sound: BLOCK_ANVIL_USE, attack-sound: ENTITY_IRON_GOLEM_ATTACK, impact-sound: BLOCK_ANVIL_LAND, particle-count: 28, particle-spread: 0.45, attack-type: HEAVY_SLASH}
+      1: {damage: 8, range: 4.5, width: 1.4, hits: 1, cooldown-ticks: 150, energy-cost: 25, particle: CRIT, activation-sound: BLOCK_STONE_BREAK, attack-sound: ENTITY_IRON_GOLEM_ATTACK, impact-sound: BLOCK_ANVIL_LAND, particle-count: 14, particle-spread: 0.3, attack-type: HEAVY_SLASH}
+      2: {damage: 12, range: 5.5, width: 1.7, hits: 1, cooldown-ticks: 190, energy-cost: 32, particle: CRIT, activation-sound: BLOCK_ANVIL_USE, attack-sound: ENTITY_IRON_GOLEM_ATTACK, impact-sound: BLOCK_ANVIL_LAND, particle-count: 28, particle-spread: 0.45, attack-type: HEAVY_SLASH}
   mist_hidden_clouds:
     style: MIST
     name: Hidden Clouds
