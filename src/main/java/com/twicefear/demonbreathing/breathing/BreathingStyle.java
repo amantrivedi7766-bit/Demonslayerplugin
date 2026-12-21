@@ -1,0 +1,3 @@
+package com.twicefear.demonbreathing.breathing;
+import org.bukkit.Particle;
+public enum BreathingStyle {WATER("Water",Particle.SPLASH),FLAME("Flame",Particle.FLAME),THUNDER("Thunder",Particle.ELECTRIC_SPARK),WIND("Wind",Particle.CLOUD),STONE("Stone",Particle.BLOCK),MIST("Mist",Particle.WHITE_ASH),BEAST("Beast",Particle.CRIT),LOVE("Love",Particle.HEART),SERPENT("Serpent",Particle.SNEEZE),SOUND("Sound",Particle.NOTE),INSECT("Insect",Particle.WITCH),SUN("Sun",Particle.END_ROD);private final String label;private final Particle particle;BreathingStyle(String l,Particle p){label=l;particle=p;}public String label(){return label;}public Particle particle(){return particle;}public static BreathingStyle parse(String s){return valueOf(s.trim().toUpperCase());}}
