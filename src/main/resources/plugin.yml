@@ -1,0 +1,11 @@
+name: DemonBreathing
+version: '${project.version}'
+main: com.twicefear.demonbreathing.DemonBreathing
+api-version: '1.21'
+commands:
+  db:
+    description: DemonBreathing commands
+    usage: /db help
+permissions:
+  demonbreathing.admin:
+    default: op
