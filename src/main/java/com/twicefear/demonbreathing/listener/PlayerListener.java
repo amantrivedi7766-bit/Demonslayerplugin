@@ -1,0 +1,3 @@
+package com.twicefear.demonbreathing.listener;
+import com.twicefear.demonbreathing.DemonBreathing;import org.bukkit.event.*;import org.bukkit.event.player.*;
+public final class PlayerListener implements Listener {private final DemonBreathing plugin;public PlayerListener(DemonBreathing p){plugin=p;}@EventHandler public void join(PlayerJoinEvent e){plugin.players().load(e.getPlayer());}@EventHandler public void quit(PlayerQuitEvent e){plugin.players().unload(e.getPlayer());}}
