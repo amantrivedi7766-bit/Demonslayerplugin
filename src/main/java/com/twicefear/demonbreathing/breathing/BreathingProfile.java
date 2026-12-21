@@ -1,0 +1,3 @@
+package com.twicefear.demonbreathing.breathing;
+import java.util.*;
+public final class BreathingProfile {private BreathingStyle style;private int level=1,xp,energy=100;private final Map<String,Long> cooldowns=new HashMap<>();public BreathingStyle style(){return style;}public void style(BreathingStyle s){style=s;}public int level(){return level;}public void level(int n){level=Math.max(1,Math.min(7,n));}public int xp(){return xp;}public void xp(int n){xp=Math.max(0,n);}public int energy(){return energy;}public void energy(int n){energy=Math.max(0,Math.min(100,n));}public Map<String,Long> cooldowns(){return cooldowns;}}
