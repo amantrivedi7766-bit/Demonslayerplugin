@@ -1,0 +1,7 @@
+energy:
+  maximum: 100
+  form-cost: 20
+combat:
+  cooldown-seconds: 5
+  range: 8.0
+  damage: 5.0
